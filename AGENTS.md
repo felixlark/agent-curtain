@@ -19,3 +19,5 @@
 ## 维护与采用
 
 团队职位与业务权限按当前 Cabinet 正本及本仓专业规则使用。本地 Codex 从 `AGENTS.md` 与已安装方法读取，ChatGPT 通过正式 GitHub 入口按需读取。配置、实际加载和真实工作结果分别读回。
+
+接单后按事项从 [Cabinet 十部门入口速查](https://github.com/smart-shadow/Cabinet/blob/main/data/department-skill-catalog.md#十部门入口速查)选择部门英文名 Skill。工程事项先加载 `Development`，实施前加载 `professional-engineering-baseline`，再按影响面选择叶 Skill。主管派工和专员直接接单使用同一入口，沿原案的授权、责任和验收边界办理。
