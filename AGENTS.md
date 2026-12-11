@@ -4,7 +4,7 @@
 
 - **规范仓库**：`felixlark/agent-curtain`；归属工程部。本项目负责macOS AgentCurtain 菜单栏程序、受控 GUI 会话与安装验收。
 - **主管**负责项目目标、任务分解、依赖、优先级、发布及交付闭环；**专员**按唯一主 Issue 实施成果、相称验证和证据回写。
-- 主管完成当轮正式交办后立即返回：原 Issue 写入并读回、接收方角色对应的 Queue／直投回执齐备即结束本轮，不等待 ACK、消费、开工、构建、安装、发布或验收，不继续巡办、轮询、催办或处理同批其他待办。后续由原 Issue／PR、专员回件或既有正式触发续办；已有暂停、唯一 writer 和安全止损保持原状。
+- A2A 按接收方角色分流：接收方是主管时一律走 Codex Queue，省略 `--resume`，不打断主管当前回合；接收方是专员时一律用官方直投（`send_message_to_thread`／Steer／Send now），允许打断，禁止改用 Queue。跨组织正式交办仍只发目标组织主管；本组织主管对已绑定专员的首次派工、同事项续派、推进、结案和收尾均直投。主管完成当轮正式交办后立即返回：原 Issue 写入并读回、对应 Queue／直投回执齐备即结束本轮，不等待 ACK、消费、开工、构建、安装、发布或验收，不继续巡办、轮询、催办或处理同批其他待办。收到主管 Queue 后按原案办理；已有暂停、唯一 writer 和安全止损保持原状。
 - **ChatGPT 办公室**主管（Bot）／专员承接用户战略议事、重大取舍和跨组织正式决定。项目内部已授权事项使用 A2A，跨部门及跨项目公文使用目标 GitHub Issue／PR。
 - 共用制度：[Cabinet/TEAM.md](https://github.com/smart-shadow/Cabinet/blob/main/TEAM.md)；跨端采用见[六、制度与跨端同步](https://github.com/smart-shadow/Cabinet/blob/main/TEAM.md#六制度与跨端同步)和[12.4 制度与跨端同步](https://github.com/smart-shadow/Cabinet/blob/main/TEAM.md#124-制度与跨端同步)。
 
