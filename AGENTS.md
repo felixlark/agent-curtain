@@ -15,6 +15,8 @@
 
 - 需要授权人决定的事项，一律在原 Issue 的「建议与选项」中按 A/B/C 列出实际影响和答后动作；单选和多选都提供「确认以上选择」，用户在该 Issue 勾选并确认或评论选择。主管和专员不在任务线程使用原生询问卡、`request_user_input*` 或自由文本选项。未答旧卡沿原 Issue 一次迁回，保留 `decision_key`、`fact_revision` 和已答状态；收到答复后由原承办继续。
 
+- 本项目当前为 macOS 产品；如涉及真实 iPhone／iPad 的调试或验收，只使用 Ghosthand Skill／CLI，禁止 XCUITest、XCUIAutomation、Appium／WDA 或其他 UI Automation 操作真机。Simulator 的 Swift Testing、单元／集成测试和必要语义 UI 测试可用，但不能替代真机。Ghosthand 故障、设备未连接或签名／配对失败时按工具故障记录并停在阻点，禁止回退 UI Automation。真机证据至少记录 Ghosthand 版本、设备与 OS、构建号、目标旅程、关键截图／OCR、操作结果和未验项。
+
 - 需求与成果沿本仓唯一 Issue 或已登记的正式项目来源；文件、代码和规范变更提交可审查 PR，其他业务结果提供原案内的可核凭证。
 - 共享 checkout、设备、发布资源在准确 writer 的安全点实施；来源按当前 GitHub commit 与获准工作树核实。
 - 项目结果完成以具体需求、当前候选、实际环境、验证证据和对应目标入口为依据。
